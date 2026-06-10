@@ -1,0 +1,1928 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أتقنت CSS 🎨 — كل خصائص CSS في مكان واحد</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- ════ SIDEBAR ════ -->
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          CSS Master 🎨<span>كل خصائص CSS في مكان واحد</span>
+        </div>
+
+        <div class="nav-group-label">الأساسيات</div>
+        <nav>
+          <a href="#s-variables">⚙️ المتغيرات</a>
+          <a href="#s-typography">📝 التايبوغرافي</a>
+          <a href="#s-colors">🎨 الألوان</a>
+          <a href="#s-boxmodel">📦 Box Model</a>
+        </nav>
+
+        <div class="nav-group-label">التخطيط</div>
+        <nav>
+          <a href="#s-display">🪟 Display</a>
+          <a href="#s-flexbox">↔️ Flexbox</a>
+          <a href="#s-grid">⊞ Grid</a>
+          <a href="#s-position">📌 Position</a>
+          <a href="#s-multicolumn">📰 Multi-Column</a>
+        </nav>
+
+        <div class="nav-group-label">التصميم</div>
+        <nav>
+          <a href="#s-backgrounds">🖼️ Backgrounds</a>
+          <a href="#s-borders">🔲 Borders</a>
+          <a href="#s-shadows">💡 Shadows</a>
+          <a href="#s-filters">🔮 Filters</a>
+        </nav>
+
+        <div class="nav-group-label">الحركة</div>
+        <nav>
+          <a href="#s-transforms">🔄 Transforms</a>
+          <a href="#s-transitions">✨ Transitions</a>
+          <a href="#s-animations">🎬 Animations</a>
+        </nav>
+
+        <div class="nav-group-label">المتقدم</div>
+        <nav>
+          <a href="#s-pseudo-classes">🎯 Pseudo-classes</a>
+          <a href="#s-pseudo-elements">✏️ Pseudo-elements</a>
+          <a href="#s-selectors">🔍 Selectors</a>
+          <a href="#s-responsive">📱 Responsive</a>
+          <a href="#s-advanced">🚀 Advanced</a>
+        </nav>
+      </aside>
+
+      <!-- ════ HEADER ════ -->
+      <header class="site-header">
+        <h1>أتقنت CSS 🎨 — من الصفر للاحتراف</h1>
+        <span class="header-badge">+80 خاصية موثقة</span>
+      </header>
+
+      <!-- ════ MAIN ════ -->
+      <main class="main-content">
+        <!-- HERO -->
+        <div class="hero">
+          <p class="hero-eyebrow">Cascading Style Sheets</p>
+          <h2>لقد أتقنت <em>CSS</em><br />بالكامل!</h2>
+          <p>
+            موقع شامل يعرض كل خصائص CSS من التخطيط والتصميم حتى الحركات المتقدمة
+            — كل شيء حي وتفاعلي
+          </p>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">45+</span
+              ><span class="hero-stat-label">خاصية رئيسية</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">80+</span
+              ><span class="hero-stat-label">قيمة مُوضحة</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">100%</span
+              ><span class="hero-stat-label">HTML+CSS فقط</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ 1. CSS VARIABLES ══ -->
+        <section class="css-section" id="s-variables">
+          <p class="section-eyebrow">01 — CSS Custom Properties</p>
+          <h2 class="section-title">المتغيرات (CSS Variables)</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              :root { --variable-name: value; } — var(--variable-name)
+            </div>
+            <div class="demo-body">
+              <div class="var-demo">
+                <p>
+                  هذه البطاقة تستخدم
+                  <strong style="color: var(--gold)">--local-accent</strong> و
+                  <strong style="color: var(--gold)">--local-size</strong>
+                  كمتغيرات محلية.
+                </p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem">
+                  المتغيرات العامة تُعرَّف في
+                  <code
+                    style="
+                      background: rgba(201, 168, 76, 0.15);
+                      padding: 0.1rem 0.3rem;
+                      border-radius: 3px;
+                    "
+                    >:root</code
+                  >
+                  وتُستخدم في أي مكان بالصفحة.
+                </p>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  gap: 0.5rem;
+                  flex-wrap: wrap;
+                "
+              >
+                <span class="prop-chip">--gold: #C9A84C</span>
+                <span class="prop-chip">--ff-display: Playfair</span>
+                <span class="prop-chip">--radius: 12px</span>
+                <span class="prop-chip">--transition: 0.28s cubic-bezier</span>
+                <span class="prop-chip">var(--gold)</span>
+                <span class="prop-chip">var(--ff-body, sans-serif)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 2. TYPOGRAPHY ══ -->
+        <section class="css-section" id="s-typography">
+          <p class="section-eyebrow">02 — Typography</p>
+          <h2 class="section-title">الخطوط والتايبوغرافي</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              font-family, font-size, font-weight, line-height, letter-spacing…
+            </div>
+            <div class="demo-body">
+              <div class="type-scale-row">
+                <span class="type-label">3rem / 900</span>
+                <span
+                  style="
+                    font-family: var(--ff-display);
+                    font-size: 3rem;
+                    font-weight: 900;
+                    color: var(--ink);
+                    line-height: 1;
+                  "
+                  >عنوان ضخم</span
+                >
+              </div>
+              <div class="type-scale-row">
+                <span class="type-label">2rem / 700</span>
+                <span
+                  style="
+                    font-family: var(--ff-display);
+                    font-size: 2rem;
+                    font-weight: 700;
+                    color: var(--ink-mid);
+                  "
+                  >عنوان كبير</span
+                >
+              </div>
+              <div class="type-scale-row">
+                <span class="type-label">1.25rem / 500</span>
+                <span
+                  style="
+                    font-size: 1.25rem;
+                    font-weight: 500;
+                    color: var(--ink);
+                  "
+                  >عنوان متوسط — DM Sans</span
+                >
+              </div>
+              <div class="type-scale-row">
+                <span class="type-label">1rem / 400</span>
+                <span
+                  style="
+                    font-size: 1rem;
+                    font-weight: 400;
+                    color: var(--ink-mid);
+                  "
+                  >نص أساسي عادي للقراءة المريحة</span
+                >
+              </div>
+              <div class="type-scale-row">
+                <span class="type-label">.82rem / mono</span>
+                <span
+                  style="
+                    font-family: var(--ff-mono);
+                    font-size: 0.82rem;
+                    color: var(--warm-gray);
+                  "
+                  >console.log('JetBrains Mono')</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              font-weight — font-style — text-decoration — text-transform
+            </div>
+            <div class="demo-body">
+              <div class="fw-demo">
+                <span style="font-weight: 300">وزن 300</span>
+                <span style="font-weight: 400">وزن 400</span>
+                <span style="font-weight: 500">وزن 500</span>
+                <span style="font-weight: 700">وزن 700</span>
+                <span style="font-weight: 900; font-family: var(--ff-display)"
+                  >وزن 900</span
+                >
+                <span style="font-style: italic">italic</span>
+                <span
+                  style="
+                    text-decoration: underline;
+                    text-decoration-color: var(--gold);
+                  "
+                  >underline</span
+                >
+                <span
+                  style="text-decoration: line-through; color: var(--warm-gray)"
+                  >strikethrough</span
+                >
+                <span
+                  style="
+                    text-transform: uppercase;
+                    letter-spacing: 0.12em;
+                    font-size: 0.8rem;
+                  "
+                  >uppercase</span
+                >
+                <span style="text-transform: capitalize">capitalize text</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              line-height — letter-spacing — word-spacing — text-align —
+              text-indent
+            </div>
+            <div
+              class="demo-body"
+              style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"
+            >
+              <div>
+                <p
+                  style="
+                    line-height: 1.2;
+                    font-size: 0.88rem;
+                    background: var(--cream);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    margin-bottom: 0.5rem;
+                  "
+                >
+                  <strong>line-height: 1.2</strong> — نص مضغوط وكثيف يناسب
+                  العناوين القصيرة
+                </p>
+                <p
+                  style="
+                    line-height: 2;
+                    font-size: 0.88rem;
+                    background: var(--cream);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                  "
+                >
+                  <strong>line-height: 2</strong> — نص مفتوح ومريح للقراءة
+                  الطويلة والفقرات الكبيرة
+                </p>
+              </div>
+              <div>
+                <p
+                  style="
+                    letter-spacing: 0.2em;
+                    font-size: 0.8rem;
+                    background: var(--cream);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    margin-bottom: 0.5rem;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                  "
+                >
+                  LETTER · SPACING · 0.2em
+                </p>
+                <p
+                  style="
+                    text-align: justify;
+                    font-size: 0.85rem;
+                    background: var(--cream);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                  "
+                >
+                  text-align: justify — النص محاذى للطرفين مما يعطيه شكلاً
+                  منتظماً كالجرائد والمجلات
+                </p>
+              </div>
+            </div>
+            <div
+              style="
+                margin-top: 0.8rem;
+                display: flex;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+              "
+            >
+              <span class="prop-chip">clamp(1rem, 3vw, 2rem)</span>
+              <span class="prop-chip">text-overflow: ellipsis</span>
+              <span class="prop-chip">white-space: nowrap</span>
+              <span class="prop-chip">word-break: break-all</span>
+              <span class="prop-chip">overflow-wrap: break-word</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 3. COLORS ══ -->
+        <section class="css-section" id="s-colors">
+          <p class="section-eyebrow">03 — Colors</p>
+          <h2 class="section-title">الألوان</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              color — background-color — opacity — color formats
+            </div>
+            <div class="demo-body">
+              <div class="color-grid">
+                <div class="color-swatch">
+                  <div class="swatch-block" style="background: #c9a84c"></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">HEX</span
+                    ><span class="swatch-val">#C9A84C</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: rgb(201, 168, 76)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">RGB</span
+                    ><span class="swatch-val">rgb(201,168,76)</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: rgba(201, 168, 76, 0.5)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">RGBA</span
+                    ><span class="swatch-val">rgba(.5)</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: hsl(43, 48%, 54%)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">HSL</span
+                    ><span class="swatch-val">hsl(43,48%,54%)</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: hsla(43, 48%, 54%, 0.6)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">HSLA</span
+                    ><span class="swatch-val">hsla(.6)</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: oklch(72% 0.12 85)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">OKLCH</span
+                    ><span class="swatch-val">oklch(72%)</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="swatch-block" style="background: goldenrod"></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">Named</span
+                    ><span class="swatch-val">goldenrod</span>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div
+                    class="swatch-block"
+                    style="background: currentColor; color: var(--gold)"
+                  ></div>
+                  <div class="swatch-info">
+                    <span class="swatch-name">current</span
+                    ><span class="swatch-val">currentColor</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gradient Text -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              background-clip: text — Gradient Text Technique
+            </div>
+            <div class="demo-body text-center">
+              <span class="grad-text">نص بلون متدرج!</span>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  gap: 0.4rem;
+                  flex-wrap: wrap;
+                  justify-content: center;
+                "
+              >
+                <span class="prop-chip">background: linear-gradient(...)</span>
+                <span class="prop-chip">-webkit-background-clip: text</span>
+                <span class="prop-chip"
+                  >-webkit-text-fill-color: transparent</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 4. BOX MODEL ══ -->
+        <section class="css-section" id="s-boxmodel">
+          <p class="section-eyebrow">04 — Box Model</p>
+          <h2 class="section-title">نموذج الصندوق (Box Model)</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              margin — border — padding — content — box-sizing
+            </div>
+            <div class="demo-body">
+              <div class="box-model-viz">
+                <div class="bm-margin">
+                  <span class="bm-label">margin (المساحة الخارجية)</span>
+                  <div class="bm-border">
+                    <span class="bm-label">border (الحدود)</span>
+                    <div class="bm-padding">
+                      <span class="bm-label">padding (الحشوة الداخلية)</span>
+                      <div class="bm-content">content<br />(المحتوى)</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 1rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">box-sizing: border-box</span>
+                <span class="prop-chip">margin: auto</span>
+                <span class="prop-chip">padding: 1rem 2rem</span>
+                <span class="prop-chip">width: min-content</span>
+                <span class="prop-chip">max-width: 900px</span>
+                <span class="prop-chip">min-height: 100vh</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 5. DISPLAY ══ -->
+        <section class="css-section" id="s-display">
+          <p class="section-eyebrow">05 — Display</p>
+          <h2 class="section-title">أنواع العرض (Display)</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              display: block | inline | inline-block | none | contents | table
+            </div>
+            <div class="demo-body">
+              <div class="display-row">
+                <span class="d-inline">inline</span> نص عادي
+                <span class="d-inline">inline ثاني</span> — يسير مع النص
+              </div>
+              <div class="display-row">
+                <div class="d-block">block — يأخذ عرض كامل</div>
+                <div class="d-block">block ثاني — سطر جديد تلقائي</div>
+              </div>
+              <div class="display-row">
+                <span class="d-inline-block">inline-block</span>
+                <span class="d-inline-block">inline-block</span>
+                <span class="d-inline-block">inline-block</span>
+              </div>
+              <p class="d-none-label">
+                display: none — هذا العنصر مخفي تماماً (visibility: hidden يخفيه
+                لكن يحافظ على المساحة)
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 6. FLEXBOX ══ -->
+        <section class="css-section" id="s-flexbox">
+          <p class="section-eyebrow">06 — Flexbox</p>
+          <h2 class="section-title">الـ Flexbox</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              display: flex — flex-direction — justify-content — align-items —
+              gap
+            </div>
+            <div class="demo-body">
+              <div class="flex-demo-wrap">
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--warm-gray);
+                    font-family: var(--ff-mono);
+                  "
+                >
+                  justify-content: flex-start
+                </p>
+                <div class="flex-row" style="justify-content: flex-start">
+                  <div class="flex-box">A</div>
+                  <div class="flex-box">B</div>
+                  <div class="flex-box">C</div>
+                </div>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--warm-gray);
+                    font-family: var(--ff-mono);
+                  "
+                >
+                  justify-content: center
+                </p>
+                <div class="flex-row" style="justify-content: center">
+                  <div class="flex-box">A</div>
+                  <div class="flex-box">B</div>
+                  <div class="flex-box">C</div>
+                </div>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--warm-gray);
+                    font-family: var(--ff-mono);
+                  "
+                >
+                  justify-content: space-between
+                </p>
+                <div class="flex-row" style="justify-content: space-between">
+                  <div class="flex-box">A</div>
+                  <div class="flex-box">B</div>
+                  <div class="flex-box">C</div>
+                </div>
+                <p
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--warm-gray);
+                    font-family: var(--ff-mono);
+                  "
+                >
+                  justify-content: space-around
+                </p>
+                <div class="flex-row" style="justify-content: space-around">
+                  <div class="flex-box">A</div>
+                  <div class="flex-box">B</div>
+                  <div class="flex-box">C</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              flex-grow — flex-shrink — flex-basis — flex — order — align-self
+            </div>
+            <div class="demo-body">
+              <div
+                class="flex-row"
+                style="align-items: stretch; min-height: 70px"
+              >
+                <div class="flex-box grow">flex-grow:1</div>
+                <div class="flex-box basis">basis:120px</div>
+                <div class="flex-box shrink">shrink:2</div>
+                <div
+                  class="flex-box"
+                  style="order: -1; background: var(--danger); color: #fff"
+                >
+                  order:-1
+                </div>
+                <div
+                  class="flex-box"
+                  style="
+                    align-self: flex-end;
+                    background: var(--success);
+                    color: #fff;
+                  "
+                >
+                  self-end
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip"
+                  >flex-direction: row | column | row-reverse</span
+                >
+                <span class="prop-chip">flex-wrap: wrap | nowrap</span>
+                <span class="prop-chip">align-content: space-between</span>
+                <span class="prop-chip">gap: 1rem 0.5rem</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 7. GRID ══ -->
+        <section class="css-section" id="s-grid">
+          <p class="section-eyebrow">07 — CSS Grid</p>
+          <h2 class="section-title">الـ Grid</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              grid-template-columns — repeat() — fr unit — gap
+            </div>
+            <div class="demo-body">
+              <p
+                style="
+                  font-size: 0.75rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin-bottom: 0.4rem;
+                "
+              >
+                grid-template-columns: repeat(3, 1fr)
+              </p>
+              <div class="grid-demo grid-demo-1" style="margin-bottom: 1rem">
+                <div class="grid-cell">1</div>
+                <div class="grid-cell">2</div>
+                <div class="grid-cell">3</div>
+              </div>
+              <p
+                style="
+                  font-size: 0.75rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin-bottom: 0.4rem;
+                "
+              >
+                grid-template-columns: 2fr 1fr 1fr
+              </p>
+              <div class="grid-demo grid-demo-2" style="margin-bottom: 1rem">
+                <div class="grid-cell">2fr</div>
+                <div class="grid-cell">1fr</div>
+                <div class="grid-cell">1fr</div>
+              </div>
+              <p
+                style="
+                  font-size: 0.75rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin-bottom: 0.4rem;
+                "
+              >
+                grid-column: span 2 — grid-row: span 2
+              </p>
+              <div class="grid-demo grid-demo-3">
+                <div class="grid-cell span2">col-span:2</div>
+                <div class="grid-cell span-row">row-span:2</div>
+                <div class="grid-cell">4</div>
+                <div class="grid-cell">5</div>
+                <div class="grid-cell">6</div>
+                <div class="grid-cell">7</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              grid-template-areas — named areas layout
+            </div>
+            <div class="demo-body">
+              <div class="grid-areas-demo">
+                <div class="grid-cell area-header">header</div>
+                <div class="grid-cell area-sidebar">sidebar</div>
+                <div class="grid-cell area-main">main content</div>
+                <div class="grid-cell area-footer">footer</div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">grid-area: hd</span>
+                <span class="prop-chip">auto-fill</span>
+                <span class="prop-chip">auto-fit</span>
+                <span class="prop-chip">minmax(200px, 1fr)</span>
+                <span class="prop-chip">place-items: center</span>
+                <span class="prop-chip">align-content: start</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 8. POSITION ══ -->
+        <section class="css-section" id="s-position">
+          <p class="section-eyebrow">08 — Positioning</p>
+          <h2 class="section-title">تحديد الموضع (Position)</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              position: static | relative | absolute | fixed | sticky — top,
+              right, bottom, left — z-index
+            </div>
+            <div class="demo-body">
+              <div class="pos-container">
+                <span class="pos-box pos-static">static (الافتراضي)</span>
+                <span class="pos-box pos-absolute"
+                  >absolute — top:20 left:20</span
+                >
+                <span class="pos-box pos-absolute-2"
+                  >absolute — bottom:12 right:12</span
+                >
+              </div>
+              <div
+                style="
+                  background: rgba(201, 168, 76, 0.06);
+                  border: 1px dashed rgba(201, 168, 76, 0.3);
+                  border-radius: 8px;
+                  padding: 0.8rem;
+                  font-size: 0.82rem;
+                  color: var(--ink-mid);
+                "
+              >
+                <p>
+                  <strong style="color: var(--ink)">static:</strong> الافتراضي،
+                  لا تأثير لـ top/left
+                </p>
+                <p>
+                  <strong style="color: var(--ink)">relative:</strong> يتحرك من
+                  موضعه الأصلي، يبقى فاضياً
+                </p>
+                <p>
+                  <strong style="color: var(--ink)">absolute:</strong> يخرج من
+                  التدفق، يتموضع نسبة لأقرب relative أب
+                </p>
+                <p>
+                  <strong style="color: var(--ink)">fixed:</strong> ثابت نسبة
+                  للشاشة (مثل الـ header هنا)
+                </p>
+                <p>
+                  <strong style="color: var(--ink)">sticky:</strong> يسير مع
+                  الصفحة حتى يصل لحد معين (مثل الـ sidebar)
+                </p>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">z-index: 100</span>
+                <span class="prop-chip">inset: 0</span>
+                <span class="prop-chip">top: 50%</span>
+                <span class="prop-chip">transform: translateY(-50%)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 9. MULTI-COLUMN ══ -->
+        <section class="css-section" id="s-multicolumn">
+          <p class="section-eyebrow">09 — Multi-Column</p>
+          <h2 class="section-title">التخطيط متعدد الأعمدة</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              column-count — column-gap — column-rule — column-span
+            </div>
+            <div class="demo-body">
+              <div class="multicolumn-demo">
+                CSS هي واحدة من أهم لغات الويب وتُستخدم لتحديد مظهر صفحات HTML.
+                تتيح CSS التحكم الكامل في الألوان والخطوط والمسافات والتخطيطات.
+                مع تطور معايير الويب، أصبحت CSS تدعم الرسوم المتحركة والتحولات
+                الثلاثية الأبعاد. يستطيع المطورون الآن بناء واجهات متكاملة
+                باستخدام CSS Grid وFlexbox دون الحاجة لإطارات عمل خارجية. هذا
+                النص مقسم إلى ثلاثة أعمدة باستخدام خاصية column-count وهي ميزة
+                رائعة لعرض المقالات الطويلة.
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">column-count: 3</span>
+                <span class="prop-chip">column-gap: 1.5rem</span>
+                <span class="prop-chip">column-rule: 1px solid</span>
+                <span class="prop-chip">column-span: all</span>
+                <span class="prop-chip">column-width: 200px</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 10. BACKGROUNDS ══ -->
+        <section class="css-section" id="s-backgrounds">
+          <p class="section-eyebrow">10 — Backgrounds</p>
+          <h2 class="section-title">الخلفيات</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              background-color — linear-gradient — radial-gradient —
+              conic-gradient — background-image — pattern
+            </div>
+            <div class="demo-body">
+              <div class="bg-demos">
+                <div class="bg-demo-box bg-solid">solid color</div>
+                <div class="bg-demo-box bg-linear">linear-gradient</div>
+                <div class="bg-demo-box bg-radial">radial-gradient</div>
+                <div class="bg-demo-box bg-conic">conic-gradient</div>
+                <div class="bg-demo-box bg-pattern">repeating-linear</div>
+                <div class="bg-demo-box bg-mesh">gradient mesh</div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">background-size: cover</span>
+                <span class="prop-chip">background-position: center</span>
+                <span class="prop-chip">background-repeat: no-repeat</span>
+                <span class="prop-chip">background-attachment: fixed</span>
+                <span class="prop-chip">background-origin: content-box</span>
+                <span class="prop-chip">background-clip: text</span>
+                <span class="prop-chip">backdrop-filter: blur(8px)</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 11. BORDERS ══ -->
+        <section class="css-section" id="s-borders">
+          <p class="section-eyebrow">11 — Borders</p>
+          <h2 class="section-title">الحدود والزوايا</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              border — border-style — border-radius — border-image — outline
+            </div>
+            <div class="demo-body">
+              <div class="border-demos">
+                <div class="border-box b-solid">solid</div>
+                <div class="border-box b-dashed">dashed</div>
+                <div class="border-box b-dotted">dotted</div>
+                <div class="border-box b-double">double</div>
+                <div class="border-box b-groove">groove</div>
+                <div class="border-box b-ridge">ridge</div>
+                <div class="border-box b-radius">radius:99px</div>
+                <div class="border-box b-image">border-image</div>
+                <div class="border-box b-outline">outline</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 12. SHADOWS ══ -->
+        <section class="css-section" id="s-shadows">
+          <p class="section-eyebrow">12 — Shadows</p>
+          <h2 class="section-title">الظلال</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              box-shadow — text-shadow — drop-shadow (filter) — inset shadow
+            </div>
+            <div class="demo-body">
+              <div class="shadow-demos">
+                <div class="shadow-box sh-sm">shadow-sm</div>
+                <div class="shadow-box sh-md">shadow-md</div>
+                <div class="shadow-box sh-lg">shadow-lg</div>
+                <div class="shadow-box sh-gold">gold glow</div>
+                <div class="shadow-box sh-inset">inset shadow</div>
+                <div class="shadow-box sh-text">نص بظل</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 13. FILTERS ══ -->
+        <section class="css-section" id="s-filters">
+          <p class="section-eyebrow">13 — Filters</p>
+          <h2 class="section-title">المرشحات (Filters)</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              filter: blur | brightness | contrast | grayscale | sepia |
+              saturate | hue-rotate | invert | opacity | drop-shadow
+            </div>
+            <div class="demo-body">
+              <div class="filter-demos">
+                <div class="filter-box f-none">none</div>
+                <div class="filter-box f-blur">blur(2px)</div>
+                <div class="filter-box f-brightness">brightness(1.5)</div>
+                <div class="filter-box f-contrast">contrast(1.8)</div>
+                <div class="filter-box f-grayscale">grayscale(1)</div>
+                <div class="filter-box f-sepia">sepia(1)</div>
+                <div class="filter-box f-saturate">saturate(3)</div>
+                <div class="filter-box f-hue">hue-rotate(120°)</div>
+                <div class="filter-box f-invert">invert(1)</div>
+                <div class="filter-box f-opacity">opacity(0.5)</div>
+                <div class="filter-box f-drop-shadow">drop-shadow</div>
+                <div class="filter-box f-multiple">متعددة</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 14. TRANSFORMS ══ -->
+        <section class="css-section" id="s-transforms">
+          <p class="section-eyebrow">14 — Transforms</p>
+          <h2 class="section-title">التحويلات (Transforms)</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              transform: translate | rotate | scale | skew | matrix |
+              perspective — transform-origin
+            </div>
+            <div class="demo-body">
+              <div class="transform-grid">
+                <div>
+                  <div class="tf-box tf-translate">translate</div>
+                  <span class="tf-label">translate(8,-8)</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-rotate">rotate</div>
+                  <span class="tf-label">rotate(30deg)</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-scale">scale</div>
+                  <span class="tf-label">scale(1.3)</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-skew">skew</div>
+                  <span class="tf-label">skewX(15deg)</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-3d">3D</div>
+                  <span class="tf-label">perspective rotateY</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-matrix">matrix</div>
+                  <span class="tf-label">matrix()</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-origin">origin</div>
+                  <span class="tf-label">transform-origin: top left</span>
+                </div>
+                <div>
+                  <div class="tf-box tf-multiple">multi</div>
+                  <span class="tf-label">rotate+scale+translate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 15. TRANSITIONS ══ -->
+        <section class="css-section" id="s-transitions">
+          <p class="section-eyebrow">15 — Transitions</p>
+          <h2 class="section-title">الانتقالات (Transitions)</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              transition — transition-property — transition-duration —
+              transition-timing-function — transition-delay
+            </div>
+            <div class="demo-body">
+              <p
+                style="
+                  font-size: 0.82rem;
+                  color: var(--warm-gray);
+                  margin-bottom: 1rem;
+                "
+              >
+                مرر الماوس على الأزرار لرؤية التأثير المختلف لكل timing
+                function:
+              </p>
+              <div class="trans-showcase">
+                <button class="trans-btn trans-ease">ease (الافتراضي)</button>
+                <button class="trans-btn trans-linear">linear</button>
+                <button class="trans-btn trans-ease-in">ease-in</button>
+                <button class="trans-btn trans-ease-out">ease-out</button>
+                <button class="trans-btn trans-bounce">
+                  cubic-bezier bounce
+                </button>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">transition: all .3s ease</span>
+                <span class="prop-chip">transition-delay: 0.2s</span>
+                <span class="prop-chip"
+                  >transition-property: transform, opacity</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 16. ANIMATIONS ══ -->
+        <section class="css-section" id="s-animations">
+          <p class="section-eyebrow">16 — Animations</p>
+          <h2 class="section-title">الرسوم المتحركة (@keyframes)</h2>
+          <div class="section-divider"></div>
+          <div class="demo-card">
+            <div class="demo-card-label">
+              @keyframes — animation-name — duration — timing-function — delay —
+              iteration-count — direction — fill-mode
+            </div>
+            <div class="demo-body">
+              <div class="anim-grid">
+                <div>
+                  <div class="anim-box anim-fade">fade</div>
+                  <span class="anim-label">fadeIn — alternate</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-pulse">pulse</div>
+                  <span class="anim-label">pulse — infinite</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-spin">spin</div>
+                  <span class="anim-label">rotate — linear</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-bounce">bounce</div>
+                  <span class="anim-label">bounce — ease</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-shimmer">shimmer</div>
+                  <span class="anim-label">bg-position shift</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-color">color</div>
+                  <span class="anim-label">colorCycle</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-slide">slide</div>
+                  <span class="anim-label">slideIn</span>
+                </div>
+                <div>
+                  <div class="anim-box anim-delay">delay</div>
+                  <span class="anim-label">delay: 0.8s</span>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip"
+                  >animation-iteration-count: infinite</span
+                >
+                <span class="prop-chip">animation-direction: alternate</span>
+                <span class="prop-chip">animation-fill-mode: forwards</span>
+                <span class="prop-chip">animation-play-state: paused</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 17. PSEUDO-CLASSES ══ -->
+        <section class="css-section" id="s-pseudo-classes">
+          <p class="section-eyebrow">17 — Pseudo-classes</p>
+          <h2 class="section-title">الكلاسات الوهمية</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              :hover — :focus — :active — :first-child — :last-child —
+              :nth-child — :checked — :disabled — :not — :is — :where
+            </div>
+            <div class="demo-body">
+              <ul class="pseudo-list">
+                <li>:first-child — العنصر الأول (لون مميز)</li>
+                <li>:nth-child(even) — الأرقام الزوجية</li>
+                <li>:nth-child(odd) — الأرقام الفردية</li>
+                <li>:nth-child(even) — زوجي مرة أخرى</li>
+                <li>:last-child — العنصر الأخير</li>
+              </ul>
+              <div style="margin-top: 1rem">
+                <input
+                  class="pseudo-input"
+                  type="text"
+                  placeholder=":placeholder-shown | :focus → حدود ذهبية"
+                />
+                <input
+                  class="pseudo-input"
+                  type="text"
+                  placeholder="حقل معطل"
+                  disabled
+                />
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 0.6rem;
+                    margin-bottom: 0.5rem;
+                  "
+                >
+                  <input class="pseudo-checkbox" type="checkbox" id="chk1" />
+                  <label for="chk1" style="font-size: 0.9rem; cursor: pointer"
+                    >:checked — فعّل لرؤية التغيير</label
+                  >
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.6rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">:not(.class)</span>
+                <span class="prop-chip">:is(h1,h2,h3)</span>
+                <span class="prop-chip">:where(section, article)</span>
+                <span class="prop-chip">:has(> img)</span>
+                <span class="prop-chip">:empty</span>
+                <span class="prop-chip">:root</span>
+                <span class="prop-chip">:link | :visited</span>
+                <span class="prop-chip">:focus-visible</span>
+                <span class="prop-chip">:focus-within</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 18. PSEUDO-ELEMENTS ══ -->
+        <section class="css-section" id="s-pseudo-elements">
+          <p class="section-eyebrow">18 — Pseudo-elements</p>
+          <h2 class="section-title">العناصر الوهمية</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              ::before — ::after — ::first-letter — ::first-line — ::placeholder
+              — ::selection — ::marker — ::backdrop
+            </div>
+            <div class="demo-body">
+              <div class="pe-demos">
+                <p class="pe-before">
+                  هذا النص يحتوي على ::before يعرض نجمة ذهبية نابضة
+                </p>
+                <p class="pe-after">هذا النص يحتوي على ::after</p>
+                <input
+                  class="pseudo-input pe-placeholder-demo"
+                  type="text"
+                  placeholder="::placeholder — هذا placeholder ذهبي"
+                />
+                <p class="pe-first-letter">
+                  النصوص الطويلة تستفيد كثيراً من ::first-letter لإنشاء تأثير
+                  الحرف الكبير المميز في بداية الفقرة كما في الكتب والمجلات
+                  القديمة التي كانت تستخدم هذا الأسلوب.
+                </p>
+                <p class="pe-first-line">
+                  هذا السطر الأول له ::first-letter وأول سطر يظهر بخط مميز. باقي
+                  الكلام في الفقرة يظهر بالخط الاعتيادي الطبيعي دون أي تمييز
+                  إضافي.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 19. SELECTORS ══ -->
+        <section class="css-section" id="s-selectors">
+          <p class="section-eyebrow">19 — Selectors</p>
+          <h2 class="section-title">المحددات (Selectors)</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              Universal — Element — Class — ID — Attribute — Combinator —
+              Specificity
+            </div>
+            <div class="demo-body">
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: 1fr 1fr;
+                  gap: 0.8rem;
+                  font-size: 0.85rem;
+                "
+              >
+                <div>
+                  <p
+                    style="
+                      font-weight: 700;
+                      color: var(--gold-dark);
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    أنواع المحددات:
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >*</code
+                    >
+                    — Universal Selector
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >p</code
+                    >
+                    — Element Selector
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >.class</code
+                    >
+                    — Class Selector
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >#id</code
+                    >
+                    — ID Selector
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >[attr]</code
+                    >
+                    — Attribute Selector
+                  </p>
+                  <p style="padding: 0.3rem">
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >[attr^="val"]</code
+                    >
+                    — Starts With
+                  </p>
+                </div>
+                <div>
+                  <p
+                    style="
+                      font-weight: 700;
+                      color: var(--gold-dark);
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    محددات الدمج:
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A B</code
+                    >
+                    — Descendant (أبناء)
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A > B</code
+                    >
+                    — Child (أبن مباشر)
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A + B</code
+                    >
+                    — Adjacent Sibling
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A ~ B</code
+                    >
+                    — General Sibling
+                  </p>
+                  <p
+                    style="
+                      padding: 0.3rem;
+                      border-bottom: 1px dashed rgba(201, 168, 76, 0.2);
+                    "
+                  >
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A, B</code
+                    >
+                    — Group (مجموعة)
+                  </p>
+                  <p style="padding: 0.3rem">
+                    <code
+                      style="
+                        font-family: var(--ff-mono);
+                        background: var(--cream);
+                        padding: 0.1rem 0.3rem;
+                        border-radius: 3px;
+                      "
+                      >A:has(B)</code
+                    >
+                    — Has (جديد)
+                  </p>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  background: var(--cream);
+                  padding: 0.8rem;
+                  border-radius: 8px;
+                  font-family: var(--ff-mono);
+                  font-size: 0.78rem;
+                  color: var(--ink-mid);
+                "
+              >
+                <p
+                  style="
+                    font-weight: 700;
+                    color: var(--gold-dark);
+                    margin-bottom: 0.3rem;
+                  "
+                >
+                  الأولوية (Specificity): !important > inline > ID > Class >
+                  Element
+                </p>
+                <p>
+                  !important &gt; style="" &gt; #id (0,1,0,0) &gt; .class
+                  (0,0,1,0) &gt; p (0,0,0,1)
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 20. RESPONSIVE ══ -->
+        <section class="css-section" id="s-responsive">
+          <p class="section-eyebrow">20 — Responsive Design</p>
+          <h2 class="section-title">التصميم المتجاوب</h2>
+          <div class="section-divider"></div>
+
+          <div class="demo-card">
+            <div class="demo-card-label">
+              @media — breakpoints — min-width — max-width —
+              prefers-color-scheme — print
+            </div>
+            <div class="demo-body">
+              <div class="responsive-demo">حجم شاشتك الحالي:</div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: grid;
+                  grid-template-columns: 1fr 1fr;
+                  gap: 0.6rem;
+                  font-size: 0.8rem;
+                  font-family: var(--ff-mono);
+                "
+              >
+                <div
+                  style="
+                    background: rgba(26, 107, 60, 0.08);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    border-left: 3px solid var(--success);
+                  "
+                >
+                  @media (min-width: 1024px)<br /><span
+                    style="color: var(--warm-gray)"
+                    >شاشة كبيرة</span
+                  >
+                </div>
+                <div
+                  style="
+                    background: rgba(26, 74, 138, 0.08);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    border-left: 3px solid var(--info);
+                  "
+                >
+                  @media (768px-1023px)<br /><span
+                    style="color: var(--warm-gray)"
+                    >تابلت</span
+                  >
+                </div>
+                <div
+                  style="
+                    background: rgba(192, 57, 43, 0.08);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    border-left: 3px solid var(--danger);
+                  "
+                >
+                  @media (max-width: 767px)<br /><span
+                    style="color: var(--warm-gray)"
+                    >موبايل</span
+                  >
+                </div>
+                <div
+                  style="
+                    background: rgba(201, 168, 76, 0.08);
+                    padding: 0.6rem;
+                    border-radius: 6px;
+                    border-left: 3px solid var(--gold);
+                  "
+                  class="dark-mode-note"
+                >
+                  @media prefers-color-scheme: dark<br /><span
+                    style="color: var(--warm-gray)"
+                    >الوضع الداكن</span
+                  >
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">clamp(1rem, 3vw, 2rem)</span>
+                <span class="prop-chip">min()</span>
+                <span class="prop-chip">max()</span>
+                <span class="prop-chip">vw / vh / vmin / vmax</span>
+                <span class="prop-chip">rem / em / %</span>
+                <span class="prop-chip">container queries</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══ 21. ADVANCED ══ -->
+        <section class="css-section" id="s-advanced">
+          <p class="section-eyebrow">21 — Advanced CSS</p>
+          <h2 class="section-title">الخصائص المتقدمة</h2>
+          <div class="section-divider"></div>
+
+          <!-- Overflow -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              overflow — text-overflow — overflow-x — overflow-y
+            </div>
+            <div class="demo-body">
+              <div class="overflow-demos">
+                <div class="ov-box ov-hidden">
+                  overflow:hidden — هذا النص طويل جداً وسيتم قطعه عند الحافة دون
+                  إظهار شريط التمرير
+                </div>
+                <div class="ov-box ov-scroll">
+                  overflow:scroll — هذا النص طويل جداً وستظهر أشرطة تمرير دائماً
+                  حتى لو لم يكن النص يحتاجها
+                </div>
+                <div class="ov-box ov-ellipsis">
+                  text-overflow:ellipsis — هذا النص الطويل سيظهر بنقاط في
+                  النهاية...
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clip Path -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              clip-path: circle | ellipse | polygon | inset
+            </div>
+            <div class="demo-body">
+              <div class="clip-demos">
+                <div>
+                  <div class="clip-box clip-circle">circle</div>
+                  <span class="tf-label">circle(45%)</span>
+                </div>
+                <div>
+                  <div class="clip-box clip-ellipse">ellipse</div>
+                  <span class="tf-label">ellipse()</span>
+                </div>
+                <div>
+                  <div class="clip-box clip-polygon">triangle</div>
+                  <span class="tf-label">polygon()</span>
+                </div>
+                <div>
+                  <div class="clip-box clip-inset">inset</div>
+                  <span class="tf-label">inset()</span>
+                </div>
+                <div>
+                  <div class="clip-box clip-hex">hexagon</div>
+                  <span class="tf-label">polygon hex</span>
+                </div>
+                <div>
+                  <div class="clip-box clip-star">star</div>
+                  <span class="tf-label">polygon star</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Object Fit -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              object-fit: fill | contain | cover | none | scale-down —
+              object-position
+            </div>
+            <div class="demo-body">
+              <div class="objfit-demos">
+                <div class="objfit-box">
+                  <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=200&q=60"
+                    alt="demo"
+                    class="obj-fill"
+                  /><span class="objfit-label">fill</span>
+                </div>
+                <div class="objfit-box">
+                  <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=200&q=60"
+                    alt="demo"
+                    class="obj-contain"
+                  /><span class="objfit-label">contain</span>
+                </div>
+                <div class="objfit-box">
+                  <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=200&q=60"
+                    alt="demo"
+                    class="obj-cover"
+                  /><span class="objfit-label">cover</span>
+                </div>
+                <div class="objfit-box">
+                  <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=200&q=60"
+                    alt="demo"
+                    class="obj-scale"
+                  /><span class="objfit-label">scale-down</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cursors -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              cursor: pointer | text | move | grab | not-allowed | crosshair |
+              zoom-in…
+            </div>
+            <div class="demo-body">
+              <div class="cursor-demos">
+                <div class="cursor-box cur-default">default</div>
+                <div class="cursor-box cur-pointer">pointer</div>
+                <div class="cursor-box cur-text">text</div>
+                <div class="cursor-box cur-move">move</div>
+                <div class="cursor-box cur-grab">grab</div>
+                <div class="cursor-box cur-zoom-in">zoom-in</div>
+                <div class="cursor-box cur-zoom-out">zoom-out</div>
+                <div class="cursor-box cur-not">not-allowed</div>
+                <div class="cursor-box cur-wait">wait</div>
+                <div class="cursor-box cur-crosshair">crosshair</div>
+                <div class="cursor-box cur-ns">ns-resize</div>
+                <div class="cursor-box cur-ew">ew-resize</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS Counters -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              counter-reset — counter-increment — counter() — content
+            </div>
+            <div class="demo-body">
+              <ul class="counter-list">
+                <li>تعلمت HTML من الصفر</li>
+                <li>تعلمت CSS بالكامل</li>
+                <li>ستتعلم JavaScript قريباً</li>
+                <li>ستبني مشاريع رائعة</li>
+                <li>ستصبح مطور محترف</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Aspect Ratio -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              aspect-ratio — scroll-snap — writing-mode — shape-outside
+            </div>
+            <div class="demo-body">
+              <p
+                style="
+                  font-size: 0.78rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin-bottom: 0.6rem;
+                "
+              >
+                aspect-ratio:
+              </p>
+              <div class="ar-demos">
+                <div class="ar-box ar-1-1">1:1</div>
+                <div class="ar-box ar-16-9">16:9</div>
+                <div class="ar-box ar-4-3">4:3</div>
+                <div class="ar-box ar-2-1">2:1</div>
+              </div>
+              <p
+                style="
+                  font-size: 0.78rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin: 0.8rem 0 0.4rem;
+                "
+              >
+                scroll-snap — مرر للجانب:
+              </p>
+              <div class="scroll-snap-container">
+                <div class="snap-item" style="background: var(--gold)">
+                  1 — snap-align:start
+                </div>
+                <div
+                  class="snap-item"
+                  style="background: var(--gold-dark); color: var(--cream)"
+                >
+                  2 — snap
+                </div>
+                <div
+                  class="snap-item"
+                  style="background: var(--ink); color: var(--gold)"
+                >
+                  3 — snap
+                </div>
+                <div
+                  class="snap-item"
+                  style="background: var(--ink-mid); color: var(--cream)"
+                >
+                  4 — snap
+                </div>
+                <div
+                  class="snap-item"
+                  style="background: var(--success); color: #fff"
+                >
+                  5 — snap
+                </div>
+              </div>
+
+              <p
+                style="
+                  font-size: 0.78rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin: 0.8rem 0 0.4rem;
+                "
+              >
+                writing-mode:
+              </p>
+              <div class="writing-demos">
+                <div class="wm-box wm-horizontal">horizontal-tb</div>
+                <div class="wm-box wm-vertical-rl">vertical-rl</div>
+                <div class="wm-box wm-vertical-lr">vertical-lr</div>
+              </div>
+
+              <p
+                style="
+                  font-size: 0.78rem;
+                  color: var(--warm-gray);
+                  font-family: var(--ff-mono);
+                  margin: 0.8rem 0 0.4rem;
+                "
+              >
+                shape-outside — النص يلف حول الدائرة:
+              </p>
+              <div
+                class="shape-wrap-demo"
+                style="
+                  background: var(--cream);
+                  padding: 1rem;
+                  border-radius: 8px;
+                "
+              >
+                <div class="shape-float"></div>
+                <p style="font-size: 0.85rem; color: var(--ink-mid)">
+                  shape-outside يجعل النص يلف حول الأشكال الغير مستطيلة. هذا
+                  يتيح تصاميم مجلية وإبداعية حيث يلتف النص بشكل أنيق حول الصور
+                  الدائرية أو أي شكل مخصص آخر تحدده أنت.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- User-select, pointer-events, will-change -->
+          <div class="demo-card">
+            <div class="demo-card-label">
+              user-select — pointer-events — will-change — isolation —
+              mix-blend-mode
+            </div>
+            <div class="demo-body">
+              <div class="pe-ue-demos">
+                <div class="pe-box pe-none">
+                  pointer-events:none (لا يستجيب للنقر)
+                </div>
+                <div class="pe-box us-none">user-select:none (لا يُحدد)</div>
+                <div class="pe-box us-all">
+                  user-select:all (انقر لتحديد كل شيء)
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  align-items: center;
+                  gap: 1rem;
+                "
+              >
+                <div class="will-change-demo">will-change</div>
+                <div style="font-size: 0.82rem; color: var(--warm-gray)">
+                  <p>
+                    <span style="font-family: var(--ff-mono)"
+                      >will-change: transform</span
+                    >
+                    يخبر المتصفح بتحضير GPU مسبقاً
+                  </p>
+                  <p style="margin-top: 0.3rem">
+                    <span style="font-family: var(--ff-mono)"
+                      >mix-blend-mode: multiply</span
+                    >
+                    يتحكم في كيفية دمج الطبقات
+                  </p>
+                  <p style="margin-top: 0.3rem">
+                    <span style="font-family: var(--ff-mono)"
+                      >isolation: isolate</span
+                    >
+                    يعزل السياق الجديد
+                  </p>
+                </div>
+              </div>
+              <div
+                style="
+                  margin-top: 0.8rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 0.4rem;
+                "
+              >
+                <span class="prop-chip">resize: both | vertical</span>
+                <span class="prop-chip">appearance: none</span>
+                <span class="prop-chip">content-visibility: auto</span>
+                <span class="prop-chip">contain: layout</span>
+                <span class="prop-chip">scroll-behavior: smooth</span>
+                <span class="prop-chip">scrollbar-width: thin</span>
+                <span class="prop-chip">accent-color: gold</span>
+                <span class="prop-chip">caret-color: gold</span>
+                <span class="prop-chip">tab-size: 4</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- ════ FOOTER ════ -->
+    <footer class="site-footer">
+      <strong>CSS Master 🎨</strong>
+      <p>
+        تم بناء هذا الموقع بـ HTML + CSS فقط — بدون JavaScript أو مكتبات خارجية
+      </p>
+      <p
+        style="
+          margin-top: 0.5rem;
+          color: rgba(244, 237, 216, 0.4);
+          font-family: var(--ff-mono);
+          font-size: 0.72rem;
+        "
+      >
+        © 2024 — أتقنت CSS من الصفر للاحتراف 🚀
+      </p>
+    </footer>
+  </body>
+</html>
